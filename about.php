@@ -2,7 +2,7 @@
 $name = 'Trần Thị Liễu';
 $birthday = '01/10/2007';
 $hometown = 'Hà Nội';
-$phone = '036321168';
+$phone = '0364211768';
 $class = 'CNTT D2025A';
 $school = 'Trường Đại học Thủ đô Hà Nội';
 $skills = ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL', 'Git và GitHub'];
